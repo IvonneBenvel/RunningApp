@@ -26,17 +26,3 @@ C:\Users\idasd\OneDrive\Escritorio\OneDrive\Documentos\IVONNE\1- DAW - CICLO 1\F
 C:\Users\idasd\OneDrive\Escritorio\OneDrive\Documentos\IVONNE\1- DAW - CICLO 1\FUNDAMENTOS DE PROGRAMACION\Evaluacion2 FP\EntrenamientosApp\bin\Debug\net10.0\EntrenamientosApp.pdb
 C:\Users\idasd\OneDrive\Escritorio\OneDrive\Documentos\IVONNE\1- DAW - CICLO 1\FUNDAMENTOS DE PROGRAMACION\Evaluacion2 FP\EntrenamientosApp\obj\Debug\net10.0\EntrenamientosApp.genruntimeconfig.cache
 C:\Users\idasd\OneDrive\Escritorio\OneDrive\Documentos\IVONNE\1- DAW - CICLO 1\FUNDAMENTOS DE PROGRAMACION\Evaluacion2 FP\EntrenamientosApp\obj\Debug\net10.0\ref\EntrenamientosApp.dll
-C:\Users\idasd\OneDrive\Escritorio\OneDrive\Documentos\IVONNE\1- DAW - CICLO 1\FUNDAMENTOS DE PROGRAMACION\Evaluacion2 FP\RunningApp\bin\Debug\net10.0\EntrenamientosApp.exe
-C:\Users\idasd\OneDrive\Escritorio\OneDrive\Documentos\IVONNE\1- DAW - CICLO 1\FUNDAMENTOS DE PROGRAMACION\Evaluacion2 FP\RunningApp\bin\Debug\net10.0\EntrenamientosApp.deps.json
-C:\Users\idasd\OneDrive\Escritorio\OneDrive\Documentos\IVONNE\1- DAW - CICLO 1\FUNDAMENTOS DE PROGRAMACION\Evaluacion2 FP\RunningApp\bin\Debug\net10.0\EntrenamientosApp.runtimeconfig.json
-C:\Users\idasd\OneDrive\Escritorio\OneDrive\Documentos\IVONNE\1- DAW - CICLO 1\FUNDAMENTOS DE PROGRAMACION\Evaluacion2 FP\RunningApp\bin\Debug\net10.0\EntrenamientosApp.dll
-C:\Users\idasd\OneDrive\Escritorio\OneDrive\Documentos\IVONNE\1- DAW - CICLO 1\FUNDAMENTOS DE PROGRAMACION\Evaluacion2 FP\RunningApp\bin\Debug\net10.0\EntrenamientosApp.pdb
-C:\Users\idasd\OneDrive\Escritorio\OneDrive\Documentos\IVONNE\1- DAW - CICLO 1\FUNDAMENTOS DE PROGRAMACION\Evaluacion2 FP\RunningApp\obj\Debug\net10.0\EntrenamientosApp.GeneratedMSBuildEditorConfig.editorconfig
-C:\Users\idasd\OneDrive\Escritorio\OneDrive\Documentos\IVONNE\1- DAW - CICLO 1\FUNDAMENTOS DE PROGRAMACION\Evaluacion2 FP\RunningApp\obj\Debug\net10.0\EntrenamientosApp.AssemblyInfoInputs.cache
-C:\Users\idasd\OneDrive\Escritorio\OneDrive\Documentos\IVONNE\1- DAW - CICLO 1\FUNDAMENTOS DE PROGRAMACION\Evaluacion2 FP\RunningApp\obj\Debug\net10.0\EntrenamientosApp.AssemblyInfo.cs
-C:\Users\idasd\OneDrive\Escritorio\OneDrive\Documentos\IVONNE\1- DAW - CICLO 1\FUNDAMENTOS DE PROGRAMACION\Evaluacion2 FP\RunningApp\obj\Debug\net10.0\EntrenamientosApp.csproj.CoreCompileInputs.cache
-C:\Users\idasd\OneDrive\Escritorio\OneDrive\Documentos\IVONNE\1- DAW - CICLO 1\FUNDAMENTOS DE PROGRAMACION\Evaluacion2 FP\RunningApp\obj\Debug\net10.0\EntrenamientosApp.dll
-C:\Users\idasd\OneDrive\Escritorio\OneDrive\Documentos\IVONNE\1- DAW - CICLO 1\FUNDAMENTOS DE PROGRAMACION\Evaluacion2 FP\RunningApp\obj\Debug\net10.0\refint\EntrenamientosApp.dll
-C:\Users\idasd\OneDrive\Escritorio\OneDrive\Documentos\IVONNE\1- DAW - CICLO 1\FUNDAMENTOS DE PROGRAMACION\Evaluacion2 FP\RunningApp\obj\Debug\net10.0\EntrenamientosApp.pdb
-C:\Users\idasd\OneDrive\Escritorio\OneDrive\Documentos\IVONNE\1- DAW - CICLO 1\FUNDAMENTOS DE PROGRAMACION\Evaluacion2 FP\RunningApp\obj\Debug\net10.0\EntrenamientosApp.genruntimeconfig.cache
-C:\Users\idasd\OneDrive\Escritorio\OneDrive\Documentos\IVONNE\1- DAW - CICLO 1\FUNDAMENTOS DE PROGRAMACION\Evaluacion2 FP\RunningApp\obj\Debug\net10.0\ref\EntrenamientosApp.dll
